@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/worldiety/option v0.0.0-20251007074526-863facc0bc83
-	go.wdy.de/nago v0.0.0-20261120075718-448efc88a48b
+	go.wdy.de/nago v0.0.0-20261123123052-cbbc5e8a76cb
 )
 
 require (

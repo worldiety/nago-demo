@@ -141,7 +141,8 @@ func Dataview(wnd core.Window, style dataview.Style) core.View {
 			}).
 			CreateAction(func() { createDialogPresented.Set(true) }).
 			ModelOptions(pager.ModelOptions{PageSize: 10}).
-			Search(true),
+			Search(true).
+			EntriesLabel("Fahrzeuge"),
 		createDialog(wnd, createDialogPresented),
 	).Gap(ui.L32).FullWidth()
 }
