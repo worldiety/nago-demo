@@ -18,22 +18,28 @@ func Page(wnd core.Window) core.View {
 
 func page(wnd core.Window) core.View {
 	return ui.VStack(
+		titlesStack(),
 		typoStack(ui.DefaultFontName, gridDefault(wnd)),
 		typoStack(ui.MonoFontName, gridMono(wnd)),
 	).Gap(ui.L48).Alignment(ui.Leading)
 }
 
+func titlesStack() core.View {
+	return ui.VStack(
+		ui.H1("Überschrift Level 1"),
+		ui.H2("Überschrift Level 2"),
+		ui.H3("Überschrift Level 3"),
+		ui.H4("Überschrift Level 4"),
+		ui.H5("Überschrift Level 5"),
+		ui.H6("Überschrift Level 6"),
+	).Alignment(ui.Leading)
+}
+
 func typoStack(fontName ui.FontName, content core.View) ui.TStack {
 	return ui.VStack(
-		ui.VStack(
-			ui.Text(string(fontName)).Font(ui.HeadlineLarge),
-		).
-			Alignment(ui.Leading).
-			FullWidth().
-			Border(ui.Border{BottomWidth: ui.L1, BottomColor: ui.M5}).
-			Padding(ui.Padding{Top: ui.L32}),
+		ui.H1(string(fontName)),
 		content,
-	).Gap(ui.L24).Alignment(ui.Leading)
+	).Alignment(ui.Leading)
 }
 
 func gridDefault(wnd core.Window) core.View {

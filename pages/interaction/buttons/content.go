@@ -48,7 +48,7 @@ func tablePrimary(wnd core.Window) core.View {
 			Value:     valueLastPressed(statePrimaryIconRight.Get()),
 		},
 		layout.ComponentValueTableRow{
-			Component: ui.PrimaryButton(func() { statePrimaryIcon.Set(time.Now()) }).PreIcon(icons.List),
+			Component: ui.PrimaryButton(func() { statePrimaryIcon.Set(time.Now()) }).PreIcon(icons.List).AccessibilityLabel("Nur Icon"),
 			Value:     valueLastPressed(statePrimaryIcon.Get()),
 		},
 		layout.ComponentValueTableRow{
@@ -89,7 +89,8 @@ func tablePrimaryLink() core.View {
 			Component: ui.PrimaryButton(nil).
 				HRef(url).
 				Target("_blank").
-				PreIcon(icons.List),
+				PreIcon(icons.List).
+				AccessibilityLabel("Nur Icon"),
 			Value: string(url),
 		},
 		layout.ComponentValueTableRow{
@@ -124,7 +125,7 @@ func tableSecondary(wnd core.Window) core.View {
 			Value:     valueLastPressed(stateSecondaryIconRight.Get()),
 		},
 		layout.ComponentValueTableRow{
-			Component: ui.SecondaryButton(func() { stateSecondaryIcon.Set(time.Now()) }).PreIcon(icons.List),
+			Component: ui.SecondaryButton(func() { stateSecondaryIcon.Set(time.Now()) }).PreIcon(icons.List).AccessibilityLabel("Nur Icon"),
 			Value:     valueLastPressed(stateSecondaryIcon.Get()),
 		},
 		layout.ComponentValueTableRow{
@@ -165,7 +166,8 @@ func tableSecondaryLink() core.View {
 			Component: ui.SecondaryButton(nil).
 				HRef(url).
 				Target("_blank").
-				PreIcon(icons.List),
+				PreIcon(icons.List).
+				AccessibilityLabel("Nur Icon"),
 			Value: string(url),
 		},
 		layout.ComponentValueTableRow{
@@ -200,7 +202,7 @@ func tableTertiary(wnd core.Window) core.View {
 			Value:     valueLastPressed(stateTertiaryIconRight.Get()),
 		},
 		layout.ComponentValueTableRow{
-			Component: ui.TertiaryButton(func() { stateTertiaryIcon.Set(time.Now()) }).PreIcon(icons.List),
+			Component: ui.TertiaryButton(func() { stateTertiaryIcon.Set(time.Now()) }).PreIcon(icons.List).AccessibilityLabel("Nur Icon"),
 			Value:     valueLastPressed(stateTertiaryIcon.Get()),
 		},
 		layout.ComponentValueTableRow{
@@ -241,7 +243,8 @@ func tableTertiaryLink() core.View {
 			Component: ui.TertiaryButton(nil).
 				HRef(url).
 				Target("_blank").
-				PreIcon(icons.List),
+				PreIcon(icons.List).
+				AccessibilityLabel("Nur Icon"),
 			Value: string(url),
 		},
 		layout.ComponentValueTableRow{
