@@ -50,6 +50,11 @@ var messages = []AlertContent{
 }
 
 func Content(wnd core.Window) core.View {
+	cols := 5
+	if wnd.Info().SizeClass <= core.SizeClassMedium {
+		cols = 1
+	}
+
 	return ui.Grid(
 		ui.GridCell(
 			ui.VStack(
@@ -123,7 +128,7 @@ func Content(wnd core.Window) core.View {
 				}).Title("Alert anzeigen"),
 			),
 		),
-	).Columns(5).Gap(ui.L16).Padding(ui.Padding{}.Vertical(ui.L64))
+	).Columns(cols).Gap(ui.L16).Padding(ui.Padding{}.Vertical(ui.L64))
 }
 
 func getRandomAlertContent() AlertContent {

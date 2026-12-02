@@ -110,6 +110,8 @@ go.wdy.de/nago v0.0.0-20261201065139-286e6c0f50cf h1:Rb0ZBxwTuw8nUrf4NfBVEGDfyKh
 go.wdy.de/nago v0.0.0-20261201065139-286e6c0f50cf/go.mod h1:s84hp9ASUZ5po8Ph58Fco0V2BQ6Hfebmk83uEERgENg=
 go.wdy.de/nago v0.0.0-20261201071433-aa2a48a37786 h1:w+TF7wMF+D+aJ1TXG851bBZF9zCi905PDqLx4ZRbz+c=
 go.wdy.de/nago v0.0.0-20261201071433-aa2a48a37786/go.mod h1:s84hp9ASUZ5po8Ph58Fco0V2BQ6Hfebmk83uEERgENg=
+go.wdy.de/nago v0.0.0-20261202111230-d0de6a6d7400 h1:XhV5uj7T6CN9R7Baq4521gAB+Gqa/zLDtpFifL+52rQ=
+go.wdy.de/nago v0.0.0-20261202111230-d0de6a6d7400/go.mod h1:s84hp9ASUZ5po8Ph58Fco0V2BQ6Hfebmk83uEERgENg=
 golang.org/x/crypto v0.57.0 h1:3ZVCjf8Ggz7zneR/EHRVx68Ctf+2pmIMP2UFhh9cC6M=
 golang.org/x/crypto v0.57.0/go.mod h1:Fdz0i5U6CoizGwLda9DttjSk6qlZo25zYNtR+ycvuZA=
 golang.org/x/crypto v0.58.0 h1:COkYLr4k7nDI4r6QtMML2AfzeIswWHAJthLS6K/M/54=
