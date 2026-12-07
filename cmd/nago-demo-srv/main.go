@@ -17,6 +17,7 @@ import (
 	cfginspector "go.wdy.de/nago/application/inspector/cfg"
 	cfgmigration "go.wdy.de/nago/application/migration/cfg"
 	cfgrebac "go.wdy.de/nago/application/rebac/cfg"
+	cfgusercircle "go.wdy.de/nago/application/usercircle/cfg"
 	"go.wdy.de/nago/presentation/core"
 	flowbiteOutline "go.wdy.de/nago/presentation/icons/flowbite/outline"
 	heroOutline "go.wdy.de/nago/presentation/icons/hero/outline"
@@ -37,15 +38,16 @@ func create() *application.Application {
 		cfg.SetName("NAGO Demo-App")
 		cfg.Serve(vuejs.Dist())
 
+		option.Must(cfgusercircle.Enable(cfg))
+		option.Must(cfg.Authentication())
 		option.MustZero(cfg.StandardSystems())
 		option.Must(cfgmigration.Enable(cfg))
 		option.Must(cfgrebac.Enable(cfg))
-
 		option.Must(cfginspector.Enable(cfg))
 
 		cfg.SetDecorator(
 			cfg.NewScaffold().
-				Login(false).
+				Login(true).
 				Logo(ui.Image().Embed(appIcon).Frame(ui.Frame{Height: ui.L48})).
 				Footer(
 					ui.HStack(
