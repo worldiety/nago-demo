@@ -139,7 +139,15 @@ func Content(wnd core.Window) core.View {
 			Frame(ui.Frame{}.FullWidth().FullHeight()).
 			Layout(flowchart.FlowChartLayoutVertical).
 			CustomContents(contents).
-			MaxZoom(1.5),
+			MaxZoom(1.5).
+			Toolbar(flowchart.Toolbar{
+				Actions: []flowchart.FlowChartToolbarAction{
+					flowchart.FlowChartToolbarActionAutoLayout,
+					flowchart.FlowChartToolbarActionFitView,
+					flowchart.FlowChartToolbarActionZoomIn,
+					flowchart.FlowChartToolbarActionZoomOut,
+				},
+			}),
 		lastAction(actionState),
 	).
 		Gap(ui.L8).
