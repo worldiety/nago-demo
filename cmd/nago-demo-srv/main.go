@@ -48,7 +48,6 @@ func create() *application.Application {
 		cfg.SetDecorator(
 			cfg.NewScaffold().
 				Login(true).
-				Logo(ui.Image().Embed(appIcon).Frame(ui.Frame{Height: ui.L48})).
 				Footer(
 					ui.HStack(
 						ui.Stack(

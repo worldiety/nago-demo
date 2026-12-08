@@ -5,12 +5,15 @@ import (
 
 	"go.wdy.de/nago/presentation/core"
 	"go.wdy.de/nago/presentation/ui"
+	"go.wdy.de/nago/presentation/ui/accessibility"
 	"go.wdy.de/nago/presentation/ui/dropdown"
 )
 
 func HeaderWithSelectFilter(title, filterName string, options []dropdown.Option[string], state *core.State[string]) core.View {
 	return ui.Stack(
-		ui.Text(title).Font(ui.HeadlineLarge),
+		accessibility.Accessible(
+			ui.Text(title).Font(ui.HeadlineLarge),
+		).Role(accessibility.RoleHeading),
 		ui.Spacer(),
 		ui.HStack(
 			ui.Text(fmt.Sprintf("%s:", filterName)).Font(ui.TitleLarge),
