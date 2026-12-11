@@ -23,6 +23,14 @@ func Content(wnd core.Window) core.View {
 	colorState := core.StateOf[ui.Color](wnd, "colorState")
 	actionState := core.StateOf[flowchart.FlowChartActionData](wnd, "actionState")
 
+	nodes = append(nodes, flowchart.Node{
+		ID:       "default",
+		Type:     flowchart.NodeTypeDefault,
+		Position: flowchart.Point{X: -100, Y: -25},
+		Label:    "Standard-Knoten",
+		Style:    flowchart.NodeStyleDefault,
+	})
+
 	jbusseNode, jbusseContent := personNode("jochen-busse", "Jochen Busse", "Geschäftsführer", JoeSchmoeGreen, flowchart.Point{
 		X: 100,
 		Y: -50,
