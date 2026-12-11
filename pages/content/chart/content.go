@@ -25,6 +25,7 @@ func gridBar() core.View {
 	series := []chart.Series{
 		{
 			Label: "Beliebtheit",
+			Color: ui.Color("#f7a823"),
 			DataPoints: []chart.DataPoint{
 				{
 					X: "Burger",
@@ -46,6 +47,7 @@ func gridBar() core.View {
 		},
 		{
 			Label: "Triedel-Score",
+			Color: ui.Color("#449953"),
 			DataPoints: []chart.DataPoint{
 				{
 					X: "Burger",
@@ -124,6 +126,7 @@ func gridLine() core.View {
 	series := []chart.Series{
 		{
 			Label: "Hofmanns",
+			Color: ui.Color("#f7a823"),
 			DataPoints: []chart.DataPoint{
 				{
 					X: "01/2026",
@@ -145,6 +148,7 @@ func gridLine() core.View {
 		},
 		{
 			Label: "Pommes",
+			Color: ui.Color("#449953"),
 			DataPoints: []chart.DataPoint{
 				{
 					X: "01/2026",
@@ -210,24 +214,29 @@ func gridPie() core.View {
 			Label: "Beliebtheit",
 			DataPoints: []chart.DataPoint{
 				{
-					X: "Harzer Roller",
-					Y: 20,
+					X:     "Harzer Roller",
+					Y:     20,
+					Color: ui.Color("#f7a823"),
 				},
 				{
-					X: "Burger",
-					Y: 200,
+					X:     "Burger",
+					Y:     200,
+					Color: ui.Color("#99a82a"),
 				},
 				{
-					X: "Pizza",
-					Y: 310,
+					X:     "Pizza",
+					Y:     310,
+					Color: ui.Color("#449953"),
 				},
 				{
-					X: "Pasta",
-					Y: 280,
+					X:     "Pasta",
+					Y:     280,
+					Color: ui.Color("#00816f"),
 				},
 				{
-					X: "Palak Paneer",
-					Y: 1000,
+					X:     "Palak Paneer",
+					Y:     1000,
+					Color: ui.Color("#006571"),
 				},
 			},
 		},
